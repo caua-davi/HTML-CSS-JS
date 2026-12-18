@@ -1,2 +1,2 @@
-# java-projects
-projetos desenvolvidos em Java.
+# HTML-CSS-JS
+projetos desenvolvidos em javaScript
